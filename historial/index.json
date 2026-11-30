@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261130-112812-a08960",
+      "fecha": "2026-11-30 11:28:12",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : agregar «outlet30y40» en 157 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 157,
+      "ok": 157,
+      "deshecha_por": null
+    },
+    {
       "id": "20261126-111904-c4d12f",
       "fecha": "2026-11-26 11:19:04",
       "usuario": "app",
