@@ -1,0 +1,391 @@
+{
+  "id": "20261202-130514-d8268e",
+  "fecha": "2026-12-02 13:05:14",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : agregar «calzado» en 13 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10103724933398",
+      "label": "Zapatillas Kombat Padel Kage",
+      "antes": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103725097238",
+      "label": "Zapatillas Kombat Padel Kage",
+      "antes": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103725261078",
+      "label": "Zapatillas Kombat Padel Kage",
+      "antes": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103727128854",
+      "label": "Zapatillas Kappa Logo Maserta 2 MD",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "lajoaqui2",
+        "men",
+        "precyber",
+        "unisex",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "lajoaqui2",
+        "men",
+        "precyber",
+        "unisex",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103727259926",
+      "label": "Zapatillas Kappa Logo Maserta 2 MD",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103728865558",
+      "label": "Zapatillas Logo Arvikaw",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzadomujer",
+        "precyber",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40outlet",
+        "calzadomujer",
+        "precyber",
+        "ultimasunidades",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103731290390",
+      "label": "Zapatillas Kappa Logo Holbornw",
+      "antes": [
+        "calzadomujer",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "calzadomujer",
+        "ultimasunidades",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103738532118",
+      "label": "Zapatillas Kombat Padel Match",
+      "antes": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "50cyber",
+        "50cybermonday",
+        "cybermonday",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103748165910",
+      "label": "Zapatillas Logo Fonni",
+      "antes": [
+        "40cybermonday",
+        "calzadomujer",
+        "cybermonday",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cybermonday",
+        "calzadomujer",
+        "cybermonday",
+        "ultimasunidades",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10222670020886",
+      "label": "Zapatillas Mantua",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40outlet",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10438125486358",
+      "label": "Zapatillas Kappa Logo Maserta 2 MD",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "40outlet",
+        "cybermonday",
+        "men",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "40outlet",
+        "cybermonday",
+        "men",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10456286920982",
+      "label": "Zapatillas Kappa Rernal 2 Md",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "men",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "cybermonday",
+        "men",
+        "precyber",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10502197641494",
+      "label": "Zapatillas Mantua",
+      "antes": [
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas",
+        "calzado"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
