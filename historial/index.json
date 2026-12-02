@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261202-130514-d8268e",
+      "fecha": "2026-12-02 13:05:14",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : agregar «calzado» en 13 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 13,
+      "ok": 13,
+      "deshecha_por": null
+    },
+    {
       "id": "20261130-112812-a08960",
       "fecha": "2026-11-30 11:28:12",
       "usuario": "app",
