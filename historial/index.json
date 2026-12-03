@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261203-103657-8f72ac",
+      "fecha": "2026-12-03 10:36:57",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : agregar «temporadasanteriores» en 42 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 42,
+      "ok": 42,
+      "deshecha_por": null
+    },
+    {
       "id": "20261202-130514-d8268e",
       "fecha": "2026-12-02 13:05:14",
       "usuario": "app",
