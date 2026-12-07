@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261207-121756-931056",
+      "fecha": "2026-12-07 12:17:56",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "crocs",
+      "accion": "precios",
+      "descripcion": "Crocs Argentina | Sitio Oficial: precio tachado quitar en 17 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 17,
+      "ok": 17,
+      "deshecha_por": null
+    },
+    {
       "id": "20261203-121827-f28173",
       "fecha": "2026-12-03 12:18:27",
       "usuario": "app",
