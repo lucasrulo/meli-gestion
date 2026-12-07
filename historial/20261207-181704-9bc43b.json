@@ -1,0 +1,271 @@
+{
+  "id": "20261207-181704-9bc43b",
+  "fecha": "2026-12-07 18:17:04",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : quitar «promocamisetashort, camiseta» en 8 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10476389073174",
+      "label": "Polo Kappa Minditti Club Atlético Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "atlético tucumán",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "promocamisetashort",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503921729814",
+      "label": "Remera Kappa Millido San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "promocamisetashort",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503922090262",
+      "label": "Polo Kappa Minditti San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "promocamisetashort",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10507063132438",
+      "label": "Buzo Kappa Helium Muzira Pro Aldosivi",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "aldosivi",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "promocamisetashort",
+        "short"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "aldosivi",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "short"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10524988539158",
+      "label": "Camiseta Pre Match Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "juego",
+        "men",
+        "promocamisetashort"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "juego",
+        "men"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10535483179286",
+      "label": "Camiseta Kappa Helium Mokiba Pro San Martín De Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "juego",
+        "men",
+        "promocamisetashort",
+        "san martín de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "juego",
+        "men",
+        "san martín de tucumán"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10555202011414",
+      "label": "Polo Retro Kappa Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "polo",
+        "promocamisetashort",
+        "remerasycamisetas"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "polo",
+        "remerasycamisetas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10737206329622",
+      "label": "Camiseta Kappa Helium Mokiba Pro Atlético Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "atlético tucumán",
+        "camiseta",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "juego",
+        "men",
+        "promocamisetashort",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "juego",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
