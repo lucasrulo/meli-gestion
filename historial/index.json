@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261207-181019-ad56aa",
+      "fecha": "2026-12-07 18:10:19",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : agregar «promocamisetashort» en 90 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 90,
+      "ok": 90,
+      "deshecha_por": null
+    },
+    {
       "id": "20261207-121756-931056",
       "fecha": "2026-12-07 12:17:56",
       "usuario": "app",
