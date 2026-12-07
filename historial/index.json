@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261207-181704-9bc43b",
+      "fecha": "2026-12-07 18:17:04",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «promocamisetashort, camiseta» en 8 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 8,
+      "ok": 8,
+      "deshecha_por": null
+    },
+    {
       "id": "20261207-181019-ad56aa",
       "fecha": "2026-12-07 18:10:19",
       "usuario": "app",
