@@ -1,0 +1,1360 @@
+{
+  "id": "20261207-121756-931056",
+  "fecha": "2026-12-07 12:17:56",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "crocs",
+  "accion": "precios",
+  "descripcion": "Crocs Argentina | Sitio Oficial: precio tachado quitar en 17 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9802980557086",
+      "label": "Classic Hiker Clog",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49936920477982",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920510750",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920543518",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920576286",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920609054",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920641822",
+          "compareAtPrice": "119998.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49936920477982",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920510750",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920543518",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920576286",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920609054",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936920641822",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802983440670",
+      "label": "Crocs Brooklin Buckle",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014435377438",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928571678",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928604446",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928637214",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928669982",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014435410206",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928538910",
+          "compareAtPrice": "170000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014435442974",
+          "compareAtPrice": "170000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014435377438",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928571678",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928604446",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928637214",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928669982",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014435410206",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49936928538910",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014435442974",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802983899422",
+      "label": "Crocs Brooklin Buckle",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50036555907358",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036555940126",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036555972894",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556005662",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556038430",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556071198",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556103966",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556136734",
+          "compareAtPrice": "120000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50036555907358",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036555940126",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036555972894",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556005662",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556038430",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556071198",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556103966",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50036556136734",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802988749086",
+      "label": "Crocs Classic Crush Rain Boot",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/59483161493790",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161526558",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161559326",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161592094",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161624862",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161657630",
+          "compareAtPrice": "119998.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/59483161493790",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161526558",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161559326",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161592094",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161624862",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483161657630",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802988912926",
+      "label": "Crocs Classic Crush Rain Boot",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49932726108446",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726141214",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726173982",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726206750",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726239518",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726272286",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443405598",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443438366",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443471134",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443503902",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443536670",
+          "compareAtPrice": "120000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49932726108446",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726141214",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726173982",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726206750",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726239518",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932726272286",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443405598",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443438366",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443471134",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443503902",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014443536670",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802989437214",
+      "label": "Crocs Mega Crush Sandal",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014444650782",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444683550",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49979341635870",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938424496414",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938424529182",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444716318",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444749086",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444781854",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444912926",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444978462",
+          "compareAtPrice": "180000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014445371678",
+          "compareAtPrice": "180000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014444650782",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444683550",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49979341635870",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938424496414",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938424529182",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444716318",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444749086",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444781854",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444912926",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014444978462",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014445371678",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802989863198",
+      "label": "Crocs Mega Crush Sandal",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/59483164147998",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164180766",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164213534",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164246302",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164279070",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164311838",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164344606",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164377374",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164410142",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164442910",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164475678",
+          "compareAtPrice": "120000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/59483164147998",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164180766",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164213534",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164246302",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164279070",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164311838",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164344606",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164377374",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164410142",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164442910",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483164475678",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802990715166",
+      "label": "Crocs Hiker Xscape Sandal",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014452187422",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452482334",
+          "compareAtPrice": "119998.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014452187422",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452482334",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802990944542",
+      "label": "Crocs Hiker Xscape Sandal",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014452547870",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730892574",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730925342",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730958110",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730990878",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452613406",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452711710",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452777246",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452842782",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452908318",
+          "compareAtPrice": "119998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452973854",
+          "compareAtPrice": "119998.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014452547870",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730892574",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730925342",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730958110",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932730990878",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452613406",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452711710",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452777246",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452842782",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452908318",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014452973854",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802991894814",
+      "label": "Crocs Hiker Xscape Clog",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014456185118",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456283422",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349523230",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456414494",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349555998",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349588766",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349621534",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349424926",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349457694",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349490462",
+          "compareAtPrice": "137998.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456480030",
+          "compareAtPrice": "137998.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014456185118",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456283422",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349523230",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456414494",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349555998",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349588766",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349621534",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349424926",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349457694",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349490462",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014456480030",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802992320798",
+      "label": "Crocs Echo Marbled Clog",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50014457004318",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349031710",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349064478",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457037086",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349097246",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457102622",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457135390",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457168158",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457200926",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457233694",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457266462",
+          "compareAtPrice": "120000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50014457004318",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349031710",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349064478",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457037086",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938349097246",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457102622",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457135390",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457168158",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457200926",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457233694",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014457266462",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802993172766",
+      "label": "Crocs Crush Slide",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49932737446174",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737478942",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737511710",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737544478",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737577246",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458806558",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458839326",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458872094",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458904862",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458937630",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458970398",
+          "compareAtPrice": "138000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49932737446174",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737478942",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737511710",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737544478",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737577246",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458806558",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458839326",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458872094",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458904862",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458937630",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014458970398",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802993336606",
+      "label": "Crocs Crush Slide",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49932737741086",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737773854",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737806622",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737839390",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737872158",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459003166",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459035934",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459068702",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459101470",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459134238",
+          "compareAtPrice": "120000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459167006",
+          "compareAtPrice": "120000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49932737741086",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737773854",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737806622",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737839390",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932737872158",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459003166",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459035934",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459068702",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459101470",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459134238",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014459167006",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802993402142",
+      "label": "Crocs Crush Slide",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/59483162902814",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483162935582",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483162968350",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163001118",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163033886",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163066654",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163099422",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163132190",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163164958",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163197726",
+          "compareAtPrice": "138000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163230494",
+          "compareAtPrice": "138000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/59483162902814",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483162935582",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483162968350",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163001118",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163033886",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163066654",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163099422",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163132190",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163164958",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163197726",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/59483163230494",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802995040542",
+      "label": "Crocs Paw Patrol Off Court Clg T",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49938347819294",
+          "compareAtPrice": "80000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938347852062",
+          "compareAtPrice": "80000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014460969246",
+          "compareAtPrice": "80000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014461002014",
+          "compareAtPrice": "80000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49938347819294",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49938347852062",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014460969246",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014461002014",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802996515102",
+      "label": "Crocs Stomp Slide",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49932748161310",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748194078",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748226846",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748259614",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748292382",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748325150",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463131934",
+          "compareAtPrice": "160000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49932748161310",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748194078",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748226846",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748259614",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748292382",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748325150",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463131934",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9802996678942",
+      "label": "Crocs Stomp Slide",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49932748587294",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463164702",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748620062",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748652830",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748685598",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748718366",
+          "compareAtPrice": "160000.00"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463197470",
+          "compareAtPrice": "160000.00"
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49932748587294",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463164702",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748620062",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748652830",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748685598",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49932748718366",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50014463197470",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
