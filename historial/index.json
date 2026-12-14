@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261214-124627-429bc4",
+      "fecha": "2026-12-14 12:46:27",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "sorel",
+      "accion": "precios",
+      "descripcion": "Sorel: cargar precios de 20 modelo-color (120 SKU)",
+      "reversible": true,
+      "deshace": null,
+      "total": 20,
+      "ok": 20,
+      "deshecha_por": null
+    },
+    {
       "id": "20261214-104036-bca5a1",
       "fecha": "2026-12-14 10:40:36",
       "usuario": "app",
