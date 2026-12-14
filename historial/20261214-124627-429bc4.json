@@ -1,0 +1,1414 @@
+{
+  "id": "20261214-124627-429bc4",
+  "fecha": "2026-12-14 12:46:27",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "sorel",
+  "accion": "precios",
+  "descripcion": "Sorel: cargar precios de 20 modelo-color (120 SKU)",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9020373008574",
+      "label": "Zapatilla Callsign Horizon™ Low GTX de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145442074814",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442107582",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442140350",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442173118",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442205886",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442238654",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145442074814",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442107582",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442140350",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442173118",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442205886",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145442238654",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9020373041342",
+      "label": "Zapatilla Callsign Horizon™ Low GTX de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145441157310",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441190078",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441222846",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441255614",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441288382",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441321150",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145441157310",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441190078",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441222846",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441255614",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441288382",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145441321150",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028364337342",
+      "label": "Zapatilla Daystorm Nomad GTX de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145411502270",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411535038",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411567806",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411600574",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411633342",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411666110",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145411502270",
+          "price": "509999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411535038",
+          "price": "509999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411567806",
+          "price": "509999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411600574",
+          "price": "509999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411633342",
+          "price": "509999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145411666110",
+          "price": "509999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028364533950",
+      "label": "Zapatilla Callsign Horizon™ Mid GTX de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145411993790",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412026558",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412059326",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412092094",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412124862",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412157630",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145411993790",
+          "price": "489999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412026558",
+          "price": "489999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412059326",
+          "price": "489999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412092094",
+          "price": "489999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412124862",
+          "price": "489999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412157630",
+          "price": "489999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028364763326",
+      "label": "Bota Caribou™ WP de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145412747454",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412780222",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412812990",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412845758",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412878526",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412911294",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145412747454",
+          "price": "349999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412780222",
+          "price": "349999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412812990",
+          "price": "349999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412845758",
+          "price": "349999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412878526",
+          "price": "349999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145412911294",
+          "price": "349999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028365091006",
+      "label": "Bota Daystorm Chelsea WP de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145413763262",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413796030",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413828798",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413861566",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413894334",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413927102",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145413763262",
+          "price": "559999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413796030",
+          "price": "559999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413828798",
+          "price": "559999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413861566",
+          "price": "559999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413894334",
+          "price": "559999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145413927102",
+          "price": "559999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028365353150",
+      "label": "Bota Callsign Conquest GTX de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145414484158",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414516926",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414549694",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414582462",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414615230",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414647998",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145414484158",
+          "price": "579999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414516926",
+          "price": "579999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414549694",
+          "price": "579999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414582462",
+          "price": "579999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414615230",
+          "price": "579999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145414647998",
+          "price": "579999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451139774",
+      "label": "Bota Lark-47 Chelsea de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145710248126",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710280894",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710313662",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710346430",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710379198",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710411966",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145710248126",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710280894",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710313662",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710346430",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710379198",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710411966",
+          "price": "399999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451238078",
+      "label": "Bota Lark-47 Chelsea de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145710608574",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710641342",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710674110",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710706878",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710739646",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710772414",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145710608574",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710641342",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710674110",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710706878",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710739646",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145710772414",
+          "price": "399999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451303614",
+      "label": "Bota Lark-47 Chelsea de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145711263934",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711296702",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711329470",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711362238",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711395006",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711427774",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145711263934",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711296702",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711329470",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711362238",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711395006",
+          "price": "399999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711427774",
+          "price": "399999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451369150",
+      "label": "Bota Lark-47™ Boot WP de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145711788222",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711820990",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711853758",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711886526",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711919294",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711952062",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145711788222",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711820990",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711853758",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711886526",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711919294",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145711952062",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451500222",
+      "label": "Zapatilla Callsign Horizon™ Low GTX de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145712935102",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145712967870",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713000638",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713033406",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713066174",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713098942",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145712935102",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145712967870",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713000638",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713033406",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713066174",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713098942",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451565758",
+      "label": "Zapatilla Callsign Horizon™ Low GTX de Hombre",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145713459390",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713492158",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713524926",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713557694",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713590462",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713623230",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145713459390",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713492158",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713524926",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713557694",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713590462",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145713623230",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451664062",
+      "label": "Bota Out N About IV Chelsea Rain WP de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145714147518",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714180286",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714213054",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714245822",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714278590",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714311358",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145714147518",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714180286",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714213054",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714245822",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714278590",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714311358",
+          "price": "229999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451762366",
+      "label": "Bota Out N About IV Chelsea Rain WP de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145714704574",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714737342",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714770110",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714802878",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714835646",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714868414",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145714704574",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714737342",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714770110",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714802878",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714835646",
+          "price": "229999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145714868414",
+          "price": "229999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028451893438",
+      "label": "Zapatilla Kinetic™ Array de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145715884222",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715916990",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715949758",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715982526",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716015294",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716048062",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145715884222",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715916990",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715949758",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145715982526",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716015294",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716048062",
+          "price": "289999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028452024510",
+      "label": "Zapatilla Kinetic™ Array de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145716441278",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716474046",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716506814",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716539582",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716572350",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716605118",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145716441278",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716474046",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716506814",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716539582",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716572350",
+          "price": "289999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716605118",
+          "price": "289999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028452122814",
+      "label": "Zapatilla Callsign™ Daybreak LX de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145716965566",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716998334",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717031102",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717063870",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717096638",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717129406",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145716965566",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145716998334",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717031102",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717063870",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717096638",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717129406",
+          "price": "339999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9028452188350",
+      "label": "Zapatilla Callsign™ Daybreak LX de Mujer",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/49145717358782",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717391550",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717424318",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717457086",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717489854",
+          "price": "99999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717522622",
+          "price": "99999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/49145717358782",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717391550",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717424318",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717457086",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717489854",
+          "price": "339999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/49145717522622",
+          "price": "339999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9220356669630",
+      "label": "Bota Lark-47™ Boot Wp",
+      "antes": [
+        {
+          "id": "gid://shopify/ProductVariant/50090876829886",
+          "price": "0.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876928190",
+          "price": "0.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876960958",
+          "price": "0.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876993726",
+          "price": "0.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090877026494",
+          "price": "0.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090877059262",
+          "price": "0.00",
+          "compareAtPrice": null
+        }
+      ],
+      "despues": [
+        {
+          "id": "gid://shopify/ProductVariant/50090876829886",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876928190",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876960958",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090876993726",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090877026494",
+          "price": "459999.00",
+          "compareAtPrice": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/50090877059262",
+          "price": "459999.00",
+          "compareAtPrice": null
+        }
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
