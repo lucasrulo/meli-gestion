@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261214-103432-8ae66b",
+      "fecha": "2026-12-14 10:34:32",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : agregar «clubesdescuentos» en 9 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 9,
+      "ok": 9,
+      "deshecha_por": null
+    },
+    {
       "id": "20261214-103310-c0f65a",
       "fecha": "2026-12-14 10:33:10",
       "usuario": "app",
