@@ -1,0 +1,272 @@
+{
+  "id": "20261214-103912-6c4767",
+  "fecha": "2026-12-14 10:39:12",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : agregar «clubesdescuentos» en 8 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10503919862038",
+      "label": "Campera Kappa Mikeli San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "salida",
+        "san martin de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503920779542",
+      "label": "Campera Kappa Mequo San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "salida",
+        "san martin de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503921271062",
+      "label": "Remera Kappa Millido San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "san martín de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "san martín de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503921729814",
+      "label": "Remera Kappa Millido San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503922090262",
+      "label": "Polo Kappa Minditti San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503922483478",
+      "label": "Polo Kappa Minditti San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "san martin de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503984972054",
+      "label": "Bermuda Kappa Mafio San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida",
+        "san martín de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida",
+        "san martín de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10503985234198",
+      "label": "Pantalón Kappa Messo San Martín de Tucumán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida",
+        "san martín de tucumán"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "club",
+        "clubes",
+        "cybermonday",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida",
+        "san martín de tucumán",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
