@@ -1,0 +1,272 @@
+{
+  "id": "20261214-102424-ce2071",
+  "fecha": "2026-12-14 10:24:24",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : agregar «clubesdescuentos» en 8 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10450437374230",
+      "label": "Pantalón kappa Messo Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "salida",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437472534",
+      "label": "Short kappa Mafio Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "promocamisetashort",
+        "salida",
+        "short"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "promocamisetashort",
+        "salida",
+        "short",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437505302",
+      "label": "Remera kappa Millido Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437538070",
+      "label": "Remera kappa Millido Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437701910",
+      "label": "Campera kappa Mequo Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "salida",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "salida",
+        "ultimasunidades",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437800214",
+      "label": "Polo Kappa Minditti Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "unisex"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "unisex",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10450437832982",
+      "label": "Polo Kappa Minditti Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "salida",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10524988702998",
+      "label": "Campera Kappa Mikeli Huracán",
+      "antes": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "salida",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2026",
+        "25cybermonday",
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "cybermonday",
+        "huracán",
+        "indumentaria",
+        "men",
+        "salida",
+        "ultimasunidades",
+        "clubesdescuentos"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
