@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261217-140130-267f0e",
+      "fecha": "2026-12-17 14:01:30",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "columbia",
+      "accion": "tags_set",
+      "descripcion": "Columbia Sportwear: quitar «30off» en 21 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 21,
+      "ok": 21,
+      "deshecha_por": null
+    },
+    {
       "id": "20261217-135809-ab93d2",
       "fecha": "2026-12-17 13:58:09",
       "usuario": "app",
