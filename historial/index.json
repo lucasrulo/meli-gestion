@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261217-140307-b6081d",
+      "fecha": "2026-12-17 14:03:07",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "columbia",
+      "accion": "tags_set",
+      "descripcion": "Columbia Sportwear: agregar «40off» en 21 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 21,
+      "ok": 21,
+      "deshecha_por": null
+    },
+    {
       "id": "20261217-140224-ffad52",
       "fecha": "2026-12-17 14:02:24",
       "usuario": "app",
