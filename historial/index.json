@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261217-135537-cd527a",
+      "fecha": "2026-12-17 13:55:37",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "columbia",
+      "accion": "tags_set",
+      "descripcion": "Columbia Sportwear: quitar «outlet» en 241 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 241,
+      "ok": 241,
+      "deshecha_por": null
+    },
+    {
       "id": "20261217-135322-53b476",
       "fecha": "2026-12-17 13:53:22",
       "usuario": "app",
