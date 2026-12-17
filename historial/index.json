@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261217-135809-ab93d2",
+      "fecha": "2026-12-17 13:58:09",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "columbia",
+      "accion": "tags_set",
+      "descripcion": "Columbia Sportwear: agregar «30off, outlet» en 207 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 207,
+      "ok": 207,
+      "deshecha_por": null
+    },
+    {
       "id": "20261217-135537-cd527a",
       "fecha": "2026-12-17 13:55:37",
       "usuario": "app",
