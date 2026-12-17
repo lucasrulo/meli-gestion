@@ -1,0 +1,39 @@
+{
+  "id": "20261217-140224-ffad52",
+  "fecha": "2026-12-17 14:02:24",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "columbia",
+  "accion": "tags_set",
+  "descripcion": "Columbia Sportwear: quitar «40off» en 1 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9135343534334",
+      "label": "Buzo Helvetia™ II de polar con medio cierre snap Columbia para mujer",
+      "antes": [
+        "40off",
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
