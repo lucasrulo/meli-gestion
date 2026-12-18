@@ -1,0 +1,1075 @@
+{
+  "id": "20261217-142225-842cdf",
+  "fecha": "2026-12-17 14:22:25",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "columbia",
+  "accion": "tags_set",
+  "descripcion": "Columbia Sportwear: quitar «outlet» en 43 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9132679954686",
+      "label": "Botas impermeables de senderismo Strata Trail™ Mid de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132680020222",
+      "label": "Botas impermeables de senderismo Strata Trail™ Mid de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132684542206",
+      "label": "Camisa Bahama™ II de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "bestsellers",
+        "camisa",
+        "INDUMENTARIA",
+        "MEN",
+        "outlet",
+        "pesca",
+        "proteccionsolar"
+      ],
+      "despues": [
+        "actividades",
+        "bestsellers",
+        "camisa",
+        "INDUMENTARIA",
+        "MEN",
+        "pesca",
+        "proteccionsolar"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132685590782",
+      "label": "Chaleco de polar Columbia Fast Trek™ para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132685623550",
+      "label": "Chaleco de polar Columbia Fast Trek™ para hombre",
+      "antes": [
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132685852926",
+      "label": "Campera Fast Trek™ II de Columbia para mujer",
+      "antes": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132685918462",
+      "label": "Campera Fast Trek™ II de Columbia para mujer",
+      "antes": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132686967038",
+      "label": "Campera de polar Zing™ III de Columbia para niño",
+      "antes": [
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño30off",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño30off",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132688834814",
+      "label": "Calzas Move™ de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "calza",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "senderismo",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "calza",
+        "INDUMENTARIA",
+        "PANT",
+        "senderismo",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132688933118",
+      "label": "Calzas Move™ de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "calza",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "senderismo",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "calza",
+        "INDUMENTARIA",
+        "PANT",
+        "senderismo",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132689522942",
+      "label": "Buzo de polar con medio cierre Benton Springs™ II de Columbia para mujer",
+      "antes": [
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132689686782",
+      "label": "Buzo de polar con medio cierre Benton Springs™ II de Columbia para mujer",
+      "antes": [
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132689916158",
+      "label": "Campera resistente al agua Columbia Switchback™ IV para mujer",
+      "antes": [
+        "camperalluvia",
+        "camperasychalecos",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperalluvia",
+        "camperasychalecos",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132690669822",
+      "label": "Buzo Columbia Meridian Creek™ para hombre",
+      "antes": [
+        "HOODY",
+        "INDUMENTARIA",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "pullover"
+      ],
+      "despues": [
+        "HOODY",
+        "INDUMENTARIA",
+        "MEN",
+        "outdoor",
+        "pullover"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132690735358",
+      "label": "Buzo Columbia Meridian Creek™ para hombre",
+      "antes": [
+        "HOODY",
+        "INDUMENTARIA",
+        "MEN",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "HOODY",
+        "INDUMENTARIA",
+        "MEN",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132692930814",
+      "label": "Rompevientos con capucha Spire Valley™ de Columbia para hombre",
+      "antes": [
+        "camperasychalecos",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132693750014",
+      "label": "Pantalones deportivos Hike™ II de Columbia para niño",
+      "antes": [
+        "actividades",
+        "diadelniño",
+        "INDUMENTARIA",
+        "KIDS",
+        "niño30off",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "diadelniño",
+        "INDUMENTARIA",
+        "KIDS",
+        "niño30off",
+        "PANT",
+        "pantalonesyshort",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132701778174",
+      "label": "Campera de polar lBackbowl™ II de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "MEN",
+        "outdoor",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132709773566",
+      "label": "Campera softshell híbrida Trailborne™ de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132710035710",
+      "label": "Campera softshell con capucha Tall Heights™ III de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132710101246",
+      "label": "Campera softshell con capucha Tall Heights™ III de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "argentina",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "argentina",
+        "camperasychalecos",
+        "capasuave",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132711444734",
+      "label": "Campera de polar Fast Trek™ V de Columbia para niño",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño40off",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño40off",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132712001790",
+      "label": "Remera técnica de manga larga Alpine Chill™ Pro II de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "MEN",
+        "outlet",
+        "senderismo",
+        "T-SHIRT"
+      ],
+      "despues": [
+        "actividades",
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "MEN",
+        "senderismo",
+        "T-SHIRT"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135309848830",
+      "label": "Botas impermeables de senderismo Crestwood™ Mid Waterproof de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314043134",
+      "label": "Campera de polar Benton Springs™ con cierre delantero  Columbia para niño",
+      "antes": [
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño30off",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño30off",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135317811454",
+      "label": "Remera térmica Midweight Stretch manga larga Columbia para mujer",
+      "antes": [
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "nieve",
+        "outlet",
+        "ski",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "despues": [
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "nieve",
+        "ski",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135318139134",
+      "label": "Campera Heavenly™ Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135329050878",
+      "label": "Campera de polar Columbia Sequoia Grove™ para mujer",
+      "antes": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135329149182",
+      "label": "Campera de polar Columbia Sequoia Grove™ para mujer",
+      "antes": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135329935614",
+      "label": "Pantalón Columbia Brea Falls™ para mujer",
+      "antes": [
+        "impermeable",
+        "INDUMENTARIA",
+        "outdoor",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "WOMEN"
+      ],
+      "despues": [
+        "impermeable",
+        "INDUMENTARIA",
+        "outdoor",
+        "PANT",
+        "pantalonesyshort",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135334785278",
+      "label": "Chaleco aislante Powder Lite™ II de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "aislante",
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "aislante",
+        "camperasychalecos",
+        "chaleco",
+        "INDUMENTARIA",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135338946814",
+      "label": "Campera Bugaboo™ III intercambiable impermeable Columbia para mujer",
+      "antes": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135339864318",
+      "label": "Campera impermeable Watertight™ II Columbia para niño",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "diadelniño",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "niño30off",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "diadelniño",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "niño30off",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135341895934",
+      "label": "Campera de polar Backbowl™ II con cierre delantero Columbia para mujer",
+      "antes": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135347532030",
+      "label": "Buzo de polar Helvetia™ II con medio cierre snap Columbia para hombre",
+      "antes": [
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "pullover"
+      ],
+      "despues": [
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "MEN",
+        "outdoor",
+        "pullover"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135356641534",
+      "label": "Remera técnica Stealth Spring™ de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "INDUMENTARIA",
+        "mangacorta",
+        "outlet",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "INDUMENTARIA",
+        "mangacorta",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135358181630",
+      "label": "Remera manga larga Stealth Spring con capucha y protección solar Columbia para hombre",
+      "antes": [
+        "20cyber",
+        "20cybermonday",
+        "actividades",
+        "cybermonday",
+        "INDUMENTARIA",
+        "MEN",
+        "outlet",
+        "precyber",
+        "proteccionsolar",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning"
+      ],
+      "despues": [
+        "20cyber",
+        "20cybermonday",
+        "actividades",
+        "cybermonday",
+        "INDUMENTARIA",
+        "MEN",
+        "precyber",
+        "proteccionsolar",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135364112638",
+      "label": "Cuello Freezer Zero™ II Gaiter",
+      "antes": [
+        "ACCESORIOS",
+        "actividades",
+        "cuello",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "UNISEX",
+        "WOMEN"
+      ],
+      "despues": [
+        "ACCESORIOS",
+        "actividades",
+        "cuello",
+        "MEN",
+        "outdoor",
+        "proteccionsolar",
+        "senderismo",
+        "UNISEX",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135571861758",
+      "label": "Botas impermeables de senderismo Crestwood™ Mid Waterproof de Columbia para hombre",
+      "antes": [
+        "bestsellers",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "MEN",
+        "multideporte",
+        "outlet"
+      ],
+      "despues": [
+        "bestsellers",
+        "botas",
+        "CALZADO",
+        "impermeable",
+        "MEN",
+        "multideporte"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135581167870",
+      "label": "Campera Challenger™ II rompevientos Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outdoor",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135581462782",
+      "label": "Campera Delta Ridge™ II con relleno de plumas Columbia para hombre",
+      "antes": [
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135581954302",
+      "label": "Campera Delta Ridge™ II con relleno de plumas Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135582707966",
+      "label": "Buzo Helvetia™ II de polar con medio cierre snap Columbia para mujer",
+      "antes": [
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}

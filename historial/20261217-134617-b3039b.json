@@ -1,0 +1,578 @@
+{
+  "id": "20261217-134617-b3039b",
+  "fecha": "2026-12-17 13:46:17",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "columbia",
+  "accion": "tags_set",
+  "descripcion": "Columbia Sportwear: quitar «outlet» en 20 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9132680544510",
+      "label": "Zapatillas de senderismo Peakfreak™ II Outdry™ de Columbia para hombre",
+      "antes": [
+        "20off",
+        "actividades",
+        "CALZADO",
+        "impermeable",
+        "MEN",
+        "outlet",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "CALZADO",
+        "impermeable",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132687163646",
+      "label": "Campera de Polar estampado Columbia Benton Springs™ II para niño",
+      "antes": [
+        "20off",
+        "40cybermonday",
+        "camperasychalecos",
+        "cybermonday",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño40off",
+        "outdoor",
+        "outlet"
+      ],
+      "despues": [
+        "20off",
+        "40cybermonday",
+        "camperasychalecos",
+        "cybermonday",
+        "diadelniño",
+        "INDUMENTARIA",
+        "JACKET",
+        "KIDS",
+        "lana",
+        "niño40off",
+        "outdoor"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132689948926",
+      "label": "Campera resistente al agua Columbia Switchback™ IV para mujer",
+      "antes": [
+        "20off",
+        "40cybermonday",
+        "camperalluvia",
+        "camperasychalecos",
+        "cybermonday",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "40cybermonday",
+        "camperalluvia",
+        "camperasychalecos",
+        "cybermonday",
+        "impermeable",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9132713804030",
+      "label": "Remera técnica con estampado en la espalda Parsons Point™ de Columbia para mujer",
+      "antes": [
+        "20off",
+        "30off",
+        "40cybermonday",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "mangacorta",
+        "outdoor",
+        "outlet",
+        "Remerasycamisas)",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "30off",
+        "40cybermonday",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "mangacorta",
+        "outdoor",
+        "Remerasycamisas)",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135310864638",
+      "label": "Camisa Tamiami™ II  manga corta con protección solar Columbia para hombre",
+      "antes": [
+        "20off",
+        "actividades",
+        "camisa",
+        "INDUMENTARIA",
+        "mangacorta",
+        "MEN",
+        "outlet",
+        "pesca",
+        "proteccionsolar"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "camisa",
+        "INDUMENTARIA",
+        "mangacorta",
+        "MEN",
+        "pesca",
+        "proteccionsolar"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135329575166",
+      "label": "Pantalón impermeable Shafer Canyon™ Columbia para mujer",
+      "antes": [
+        "20off",
+        "40cybermonday",
+        "actividades",
+        "cybermonday",
+        "impermeable",
+        "INDUMENTARIA",
+        "nieve",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "ski",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "40cybermonday",
+        "actividades",
+        "cybermonday",
+        "impermeable",
+        "INDUMENTARIA",
+        "nieve",
+        "PANT",
+        "pantalonesyshort",
+        "ski",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135338815742",
+      "label": "Campera Bugaboo™ III intercambiable impermeable Columbia para mujer",
+      "antes": [
+        "20off",
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135342649598",
+      "label": "Buzo Helvetia™ II de polar con medio cierre snap Columbia para mujer",
+      "antes": [
+        "20off",
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "bestsellers",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135344222462",
+      "label": "Camisa Bahama™ II manga larga con protección solar Columbia para mujer",
+      "antes": [
+        "20off",
+        "actividades",
+        "bestsellers",
+        "camisa",
+        "INDUMENTARIA",
+        "outlet",
+        "pesca",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "bestsellers",
+        "camisa",
+        "INDUMENTARIA",
+        "pesca",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135344746750",
+      "label": "Pantalón Tidal Roamer™ II con protección solar Columbia para mujer",
+      "antes": [
+        "20off",
+        "30off",
+        "actividades",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "pesca",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "30off",
+        "actividades",
+        "INDUMENTARIA",
+        "PANT",
+        "pantalonesyshort",
+        "pesca",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135353102590",
+      "label": "Campera de polar Essential Hike™ Grid de Columbia para mujer",
+      "antes": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135353233662",
+      "label": "Campera de polar Essential Hike™ Grid de Columbia para mujer",
+      "antes": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135358247166",
+      "label": "Remera manga larga Stealth Spring con capucha y protección solar Columbia para hombre",
+      "antes": [
+        "20off",
+        "actividades",
+        "INDUMENTARIA",
+        "MEN",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "INDUMENTARIA",
+        "MEN",
+        "proteccionsolar",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135573238014",
+      "label": "Remera técnica con  medio cierre DriVenture™ de Columbia para mujer",
+      "antes": [
+        "20off",
+        "actividades",
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "outlet",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "camiseta",
+        "INDUMENTARIA",
+        "mangalarga",
+        "senderismo",
+        "T-SHIRT",
+        "trailrunning",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135573369086",
+      "label": "Polar con medio cierre y estampado Sequoia Grove™ de Columbia para mujer",
+      "antes": [
+        "20off",
+        "30off",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "outlet",
+        "pullover",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "30off",
+        "INDUMENTARIA",
+        "lana",
+        "outdoor",
+        "pullover",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135573401854",
+      "label": "Campera de polar Essential Hike™ Grid de Columbia para mujer",
+      "antes": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "outlet",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "lana",
+        "outdoor",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135573729534",
+      "label": "Remera Parsons Point™ manga corta con protección solar Columbia para hombre",
+      "antes": [
+        "20off",
+        "actividades",
+        "INDUMENTARIA",
+        "mangacorta",
+        "MEN",
+        "outdoor",
+        "outlet",
+        "proteccionsolar",
+        "T-SHIRT"
+      ],
+      "despues": [
+        "20off",
+        "actividades",
+        "INDUMENTARIA",
+        "mangacorta",
+        "MEN",
+        "outdoor",
+        "proteccionsolar",
+        "T-SHIRT"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135583035646",
+      "label": "Pantalón Tidal Roamer™ II con protección solar Columbia para mujer",
+      "antes": [
+        "20off",
+        "30cybermonday",
+        "30off",
+        "actividades",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "30cybermonday",
+        "30off",
+        "actividades",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "PANT",
+        "pantalonesyshort",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135593160958",
+      "label": "Remera térmica Omni-Heat Infinity™ manga larga Columbia para mujer",
+      "antes": [
+        "20off",
+        "INDUMENTARIA",
+        "mangalarga",
+        "outlet",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "INDUMENTARIA",
+        "mangalarga",
+        "T-SHIRT",
+        "WOMEN"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135593357566",
+      "label": "Campera Powder Lite™ II con relleno sintético Columbia para hombre",
+      "antes": [
+        "20off",
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "20off",
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
