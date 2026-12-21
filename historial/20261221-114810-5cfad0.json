@@ -1,0 +1,1224 @@
+{
+  "id": "20261221-114810-5cfad0",
+  "fecha": "2026-12-21 11:48:10",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "columbia",
+  "accion": "tags_set",
+  "descripcion": "Columbia Sportwear: agregar «impermeable» en 48 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/9135314174206",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314305278",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314370814",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "30cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "30cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314436350",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "30cybermonday",
+        "actividades",
+        "argentina",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "30cybermonday",
+        "actividades",
+        "argentina",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314469118",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314567422",
+      "label": "Campera Arcadia™ II impermeable Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135314960638",
+      "label": "Campera Arcadia™ II impermeable Columbia para mujer",
+      "antes": [
+        "30cybermonday",
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30cybermonday",
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135329706238",
+      "label": "Pantalón impermeable Shafer Canyon™ Columbia para mujer",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "40off",
+        "actividades",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "precyber",
+        "ski",
+        "WOMEN"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "40off",
+        "actividades",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "outlet",
+        "PANT",
+        "pantalonesyshort",
+        "precyber",
+        "ski",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135338619134",
+      "label": "Campera Bugaboo™ III intercambiable impermeable Columbia para mujer",
+      "antes": [
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135338815742",
+      "label": "Campera Bugaboo™ III intercambiable impermeable Columbia para mujer",
+      "antes": [
+        "20off",
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "20off",
+        "3en1",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135338946814",
+      "label": "Campera Bugaboo™ III intercambiable impermeable Columbia para mujer",
+      "antes": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outdoor",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135340323070",
+      "label": "Campera impermeable Whirlibird V™ Columbia para hombre",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "precyber",
+        "ski"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "precyber",
+        "ski",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135348318462",
+      "label": "Campera Hikebound™ II impermeable Columbia para mujer",
+      "antes": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135348777214",
+      "label": "Campera impermeable Loop Trail™ Columbia para mujer",
+      "antes": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135572353278",
+      "label": "Campera intercambiable Bugaboo™ III impermeable Columbia para hombre",
+      "antes": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135572418814",
+      "label": "Campera impermeable Loop Trail™ Columbia para mujer",
+      "antes": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30off",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135572451582",
+      "label": "Campera impermeable Loop Trail™ Columbia para mujer",
+      "antes": [
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "proteccionsolar",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135580479742",
+      "label": "Campera Arcadia™ II impermeable Columbia para mujer",
+      "antes": [
+        "30cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135580512510",
+      "label": "Campera Arcadia™ II impermeable Columbia para mujer",
+      "antes": [
+        "20cyber",
+        "20cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "JACKET",
+        "precyber",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "20cyber",
+        "20cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "ddm",
+        "INDUMENTARIA",
+        "JACKET",
+        "precyber",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135581692158",
+      "label": "Campera impermeable Shotski™ Columbia para hombre",
+      "antes": [
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "ski"
+      ],
+      "despues": [
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "ski",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135583133950",
+      "label": "Campera intercambiable Bugaboo™ III impermeable Columbia para hombre",
+      "antes": [
+        "3en1",
+        "40off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo"
+      ],
+      "despues": [
+        "3en1",
+        "40off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "outlet",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135583166718",
+      "label": "Campera intercambiable Bugaboo™ III impermeable Columbia para hombre",
+      "antes": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "3en1",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135583265022",
+      "label": "Campera Hikebound™ II impermeable Columbia para mujer",
+      "antes": [
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30off",
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "outlet",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135583297790",
+      "label": "Campera Hikebound™ II impermeable Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135593652478",
+      "label": "Campera impermeable Whirlibird V™ Columbia para hombre",
+      "antes": [
+        "40cyber",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "precyber",
+        "ski"
+      ],
+      "despues": [
+        "40cyber",
+        "40cybermonday",
+        "actividades",
+        "camperasychalecos",
+        "cybermonday",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "precyber",
+        "ski",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135593750782",
+      "label": "Campera Hikebound™ II impermeable Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9135593849086",
+      "label": "Campera impermeable Loop Trail™ Columbia para mujer",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "proteccionsolar",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "proteccionsolar",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9424292708606",
+      "label": "Zapatillas impermeables de senderismo Crestwood™ de Columbia para mujer",
+      "antes": [
+        "30cyber",
+        "30cybermonday",
+        "actividades",
+        "CALZADO",
+        "cybermonday",
+        "precyber",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "30cyber",
+        "30cybermonday",
+        "actividades",
+        "CALZADO",
+        "cybermonday",
+        "precyber",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/9442015903998",
+      "label": "Campera Watertight™ II impermeable Columbia para hombre",
+      "antes": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "camperasychalecos",
+        "INDUMENTARIA",
+        "JACKET",
+        "MEN",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15426643886334",
+      "label": "Botas impermeables Newton Alpine PT™ para Mujer",
+      "antes": [
+        "30cyber",
+        "30cybermonday",
+        "botas",
+        "CALZADO",
+        "cybermonday",
+        "omni-max",
+        "outdoor",
+        "precyber",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "30cyber",
+        "30cybermonday",
+        "botas",
+        "CALZADO",
+        "cybermonday",
+        "omni-max",
+        "outdoor",
+        "precyber",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15438707917054",
+      "label": "Zapatilla de senderismo impermeable Tellurix Titanium™ de Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15438716403966",
+      "label": "Zapatilla impermeable Konos™ Trs Outdry™ de Columbia para mujer",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15438754185470",
+      "label": "Zapatillas impermeables de senderismo Crestwood™ Waterproof de Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15438763163902",
+      "label": "Zapatillas impermeables de senderismo Crestwood™ Waterproof de Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449059754238",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449059885310",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449060409598",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ Mid Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449060475134",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ Mid Columbia para hombre",
+      "antes": [
+        "CALZADO",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "MEN",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449060573438",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ de Columbia para mujer",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15449060671742",
+      "label": "Zapatilla de senderismo impermeable Peakfreak™ Titanium™ Outdry™ de Columbia para mujer",
+      "antes": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "Low Shoe (Only Shoe)",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15455530647806",
+      "label": "Zapatilla impermeable Konos™ Trs Outdry™ Mid de Columbia para mujer",
+      "antes": [
+        "CALZADO",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15455531172094",
+      "label": "Zapatilla impermeable Konos™ Trs Outdry™ Mid de Columbia para mujer",
+      "antes": [
+        "CALZADO",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "CALZADO",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15490859794686",
+      "label": "Zapatilla de senderismo impermeable Peakfreak Hera™ II Outdry™ Mid de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15595248877822",
+      "label": "Zapatillas impermeables Newton Nimble™ LTR de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15595250024702",
+      "label": "Zapatillas impermeables Newton Nimble™ LTR de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15595256316158",
+      "label": "Zapatillas impermeables Newton Nimble™ LTR de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "omni-max",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "omni-max",
+        "senderismo",
+        "WOMEN",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15595257135358",
+      "label": "Zapatillas impermeables Newton Nimble™ LTR de Columbia para mujer",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "omni-max",
+        "senderismo",
+        "WOMEN"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "omni-max",
+        "senderismo",
+        "WOMEN",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/15595258970366",
+      "label": "Zapatillas impermeables Newton Nimble™ LTR de Columbia para hombre",
+      "antes": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo",
+        "ZAPATILLA"
+      ],
+      "despues": [
+        "actividades",
+        "CALZADO",
+        "MEN",
+        "omni-max",
+        "senderismo",
+        "ZAPATILLA",
+        "impermeable"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
