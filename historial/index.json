@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261221-114810-5cfad0",
+      "fecha": "2026-12-21 11:48:10",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "columbia",
+      "accion": "tags_set",
+      "descripcion": "Columbia Sportwear: agregar «impermeable» en 48 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 48,
+      "ok": 48,
+      "deshecha_por": null
+    },
+    {
       "id": "20261218-120045-953b6b",
       "fecha": "2026-12-18 12:00:45",
       "usuario": "app",
