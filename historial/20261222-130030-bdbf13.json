@@ -1,0 +1,5615 @@
+{
+  "id": "20261222-130030-bdbf13",
+  "fecha": "2026-12-22 13:00:30",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : quitar «20precyber, 25cyber, 30cyber, 40cyber, 60cyber, calzadoprecybermujer, ddm, hotsale, precyber, precyberhombre, precybermujer» en 189 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10103705075990",
+      "label": "Ojotas 225 Banda Adam 9",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "chinela",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "chinela",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103705829654",
+      "label": "Ojotas Kappa Authentic JPN Mitel 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103706485014",
+      "label": "Sandalias Authentic 222 Banda Aster 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103709368598",
+      "label": "Zapatillas Logo Monsi",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103709630742",
+      "label": "Sandalias Authentic Aalys 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103711170838",
+      "label": "Botines Merano Tg",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "precyber",
+        "precyberhombre",
+        "precybermujer",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103721951510",
+      "label": "Zapatillas Logo Asivat 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "Out of stock",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "Out of stock",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103726014742",
+      "label": "Botines Kappa Nápoles TG",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "precyber",
+        "tg",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "tg",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103726047510",
+      "label": "Botines Kappa Nápoles TG",
+      "antes": [
+        "2x1botines",
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "precyber",
+        "tg",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2x1botines",
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "tg",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103727489302",
+      "label": "Zapatillas Kombat Performance 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103727980822",
+      "label": "Zapatillas Kombat Performance 1 Base",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "men",
+        "mujer",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103728046358",
+      "label": "Zapatillas Kombat Performance 1 Base",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "deportes",
+        "men",
+        "Out of stock",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "deportes",
+        "men",
+        "Out of stock",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103728177430",
+      "label": "Zapatillas Kombat Performance 1 Base",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103728865558",
+      "label": "Zapatillas Logo Arvikaw",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "calzadomujer",
+        "precyber",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "calzadomujer",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103729324310",
+      "label": "Zapatillas Performance 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103729488150",
+      "label": "Zapatillas Performance 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103731683606",
+      "label": "Zapatillas Logo Holborn",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103731781910",
+      "label": "Zapatillas Logo Holborn",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103732633878",
+      "label": "Botines InvIctus Ic",
+      "antes": [
+        "botines",
+        "calzado",
+        "ic",
+        "men",
+        "precyber"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "ic",
+        "men"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103736172822",
+      "label": "Zapatillas Kappa Logo Tangos",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103737516310",
+      "label": "Zapatillas Nomadw",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "calzadoprecybermujer",
+        "precyber",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103738302742",
+      "label": "Zapatillas Getano",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103739121942",
+      "label": "Zapatillas Kombat Padel Score",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "lajoaqui2",
+        "men",
+        "mujer",
+        "padel",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "deportes",
+        "hombre",
+        "lajoaqui2",
+        "men",
+        "mujer",
+        "padel",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103740072214",
+      "label": "Sandalias Authentic Cloty 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotasysandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103740203286",
+      "label": "Zapatillas Authentic vicky 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "Out of stock",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103740432662",
+      "label": "Zapatillas Logo Sanpuerto",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "50off",
+        "calzado",
+        "ddm",
+        "men",
+        "Out of stock",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "50off",
+        "calzado",
+        "men",
+        "Out of stock",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103741743382",
+      "label": "Zapatillas Kappa Logo Astos",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103741907222",
+      "label": "Zapatillas Kappa Logo Astos",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103742497046",
+      "label": "Zapatillas Authentic Denver II",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "Out of stock",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103743086870",
+      "label": "Zapatillas Kombat Clean 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103745151254",
+      "label": "Zapatillas Authentic 2 Pro",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "precyberhombre",
+        "precybermujer",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103745216790",
+      "label": "Zapatillas Authentic 2 Pro",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "precyberhombre",
+        "precybermujer",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103746691350",
+      "label": "Zapatillas Kombat Performance 4",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103746887958",
+      "label": "Zapatillas Kombat Performance 4",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "Out of stock",
+        "precyber",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "Out of stock",
+        "training",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103753376022",
+      "label": "Botines Kappa Verona Tg",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "men",
+        "mujer",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103753736470",
+      "label": "Botines Kappa Verona Tg",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "men",
+        "mujer",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103755407638",
+      "label": "Botines Kappa Verona Ic",
+      "antes": [
+        "2x1botines",
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "ic",
+        "men",
+        "mujer",
+        "precyber",
+        "salialacancha",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "2x1botines",
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "hombre",
+        "ic",
+        "men",
+        "mujer",
+        "salialacancha",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103756980502",
+      "label": "Camiseta Aldosivi Kids",
+      "antes": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103758094614",
+      "label": "Camiseta Aldosivi Home Kids",
+      "antes": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103758258454",
+      "label": "Camiseta Aldosivi Away Kids",
+      "antes": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50aldosivi",
+        "50clubes",
+        "aldosivi",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103759372566",
+      "label": "Short Kombat Pro Ryder Kids Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103759470870",
+      "label": "Short Kombat Pro Ryder Kids Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103759569174",
+      "label": "Camiseta Kombat Pro Thir Kids Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103759700246",
+      "label": "Camiseta Kombat Home Kids Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103764975894",
+      "label": "Zapatillas Logo Galter 5 Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "Out of stock",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "Out of stock",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103767597334",
+      "label": "Zapatillas Logo Isabel Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103769039126",
+      "label": "Zapatillas Kappa Logo London Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103772348694",
+      "label": "Zapatillas Logo Sanpuerto El Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103772512534",
+      "label": "Zapatillas Logo Sanpuerto El Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103779754262",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103779852566",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103779950870",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103780049174",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103780114710",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103780213014",
+      "label": "Medias Kombat Spark Pro Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103780475158",
+      "label": "Kombat Spark Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103780737302",
+      "label": "Kombat Spark Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103781261590",
+      "label": "Kombat Spark Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "kombat",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785160982",
+      "label": "Medias Kombat Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785226518",
+      "label": "Medias Kombat Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785324822",
+      "label": "Medias Kombat Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785718038",
+      "label": "Medias Kombat Spark Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785816342",
+      "label": "Medias Kombat Spark Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103793254678",
+      "label": "Remera Salida Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103793352982",
+      "label": "Remera salida Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796629782",
+      "label": "Remera Authentic Monthy",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796695318",
+      "label": "Remera Authentic Monthy",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103799644438",
+      "label": "Campera de Lluvia Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103799808278",
+      "label": "Camperón de Invierno Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "camperón",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "camperón",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103799906582",
+      "label": "Campera De Invierno Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103803937046",
+      "label": "Pantalón Largo de Salida Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103804592406",
+      "label": "Remera Authentic Mally",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103812915478",
+      "label": "Remera Authentic Truks",
+      "antes": [
+        "30outlet",
+        "60cyber",
+        "authentic",
+        "ddm",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103813275926",
+      "label": "Buzo 222 Banda Vanto",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103813538070",
+      "label": "Short kombat Dama",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "deportes",
+        "indumentaria",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "short",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103814684950",
+      "label": "Calza Kappa Logo Tape Dicles",
+      "antes": [
+        "30outlet",
+        "60cyber",
+        "calza",
+        "ddm",
+        "indumentaria",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "calza",
+        "indumentaria",
+        "outlet30y40",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103814750486",
+      "label": "Buzo Medio Cierre Entrenamiento Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104619827478",
+      "label": "Calza Logo Barni",
+      "antes": [
+        "30outlet",
+        "60cyber",
+        "calza",
+        "ddm",
+        "indumentaria",
+        "leggingmujer",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "calza",
+        "indumentaria",
+        "leggingmujer",
+        "outlet30y40",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620515606",
+      "label": "Remera Logo Egras",
+      "antes": [
+        "30outlet",
+        "60cyber",
+        "ddm",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104621695254",
+      "label": "Camiseta Kombat Pro Away Slim Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104621728022",
+      "label": "Camiseta Kombat Pro Home Regular Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104621924630",
+      "label": "Camiseta Kombat Pro Away Regular Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104622252310",
+      "label": "Short Kombat Pro Ryder Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104622645526",
+      "label": "Short Kombat Pro Ryder Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104622809366",
+      "label": "Camiseta Kombat T Pro KG Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104623038742",
+      "label": "Camiseta Kombat T Pro KG Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104623694102",
+      "label": "Camiseta Pre Match Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104623792406",
+      "label": "Remera De Entrenamiento Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104623989014",
+      "label": "Short Kombat Pro Ryder GK Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104624447766",
+      "label": "Short Kombat Pro Ryder GK Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104624644374",
+      "label": "Short Kombat Pro Ryder GK Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104624939286",
+      "label": "Short De Entrenamiento Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104630575382",
+      "label": "Buzo Authentic Tropp",
+      "antes": [
+        "30outlet",
+        "60cyber",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "ddm",
+        "indumentaria",
+        "outlet30y40",
+        "precyber",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "outlet30y40",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104632508694",
+      "label": "Remera Manga Corta Huracán Conmemorativa 1973",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104637030678",
+      "label": "Campera Anthemm Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104638669078",
+      "label": "Remera Entrenamiento Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "precyber",
+        "remera",
+        "remerasyremeras",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "remera",
+        "remerasyremeras",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104639160598",
+      "label": "Remera Entrenamiento Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "precyber",
+        "remera",
+        "remerasyremeras",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "remera",
+        "remerasyremeras",
+        "t-shirt",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104639455510",
+      "label": "Musculosa Entrenamiento Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104639652118",
+      "label": "Musculosa Entrenamiento Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104640176406",
+      "label": "Camiseta Kombat Regular Home Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104640307478",
+      "label": "Camiseta Kombat T Pro KG Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104640504086",
+      "label": "Camiseta Kombat T Pro KG Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104640700694",
+      "label": "Camiseta Kombat T Pro KG Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104641093910",
+      "label": "Camiseta Pre Match Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104645746966",
+      "label": "Remera Authentic Tahitix",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104666718486",
+      "label": "Polo Salida Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "chomba",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "polo",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "chomba",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "polo",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104680415510",
+      "label": "Short Entrenamiento Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104683266326",
+      "label": "Short Kombat Pro Ryder Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104684118294",
+      "label": "Short Kombat Pro Ryder Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104684577046",
+      "label": "Short Kombat Pro Ryder Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104684839190",
+      "label": "Short Kombat Pro Ryder Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104684970262",
+      "label": "Short Kombat Pro Ryder Huracán Juego",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104689819926",
+      "label": "Remera 222 Banda Vasto",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "authentic",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104695652630",
+      "label": "Musculosa de Entrenamiento Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "musculosa",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104695882006",
+      "label": "Musculosa de Entrenamiento Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "anterior",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "musculosa",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104697291030",
+      "label": "Campera Kappa Arsaco 2024",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104700371222",
+      "label": "Camiseta Kombat Regular Third Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104700600598",
+      "label": "Camiseta Kombat Regular Third Huracán 2025",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "calzado",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "calzado",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104704860438",
+      "label": "Buzo De Entrenamiento Medio Cierre Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104705286422",
+      "label": "Buzo De Entrenamiento Medio Cierre Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzo",
+        "buzosycamperas",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104705614102",
+      "label": "Campera de Salida Cuello Mao Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104705974550",
+      "label": "Campera Kappa Amthem Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10136610799894",
+      "label": "Botines Kappa Sorano Ic",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "ic",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "ic",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147734257942",
+      "label": "Zapatillas Kappa Paco",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147734520086",
+      "label": "Zapatillas Kappa Kombat Boldypu 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147742482710",
+      "label": "Zapatillas Logo Maserta Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147742515478",
+      "label": "Zapatillas Logo Maserta Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147742744854",
+      "label": "Zapatillas Kappa Authentic Memphis Kids 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147742810390",
+      "label": "Zapatillas Kappa Authentic Memphis Kids 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147743531286",
+      "label": "Zapatillas Bota Kappa Andem Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147744514326",
+      "label": "Zapatillas Kappa Logo Oscar EV Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "outletkids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147744940310",
+      "label": "Zapatillas Kappa Logo Delvis EV Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147744973078",
+      "label": "Zapatillas Kappa Logo Delvis EV Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148625252630",
+      "label": "Camiseta Kombat Slim Home Atlético Tucumán",
+      "antes": [
+        "2x1clubes",
+        "50atleticotucuman",
+        "50clubes",
+        "atlético tucumán",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2x1clubes",
+        "50atleticotucuman",
+        "50clubes",
+        "atlético tucumán",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148629086486",
+      "label": "Camiseta Kombat Pro GK Kids Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "precyber",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148630495510",
+      "label": "Short Kappa 4 Football LuvioZip",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "4team",
+        "deporteindumentaria",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "precyber",
+        "salialacancha",
+        "short",
+        "training",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "4team",
+        "deporteindumentaria",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "salialacancha",
+        "short",
+        "training",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632396054",
+      "label": "Camiseta Kombat Regular Third San Martín De Tucumán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50sanmartin",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remerasycamisetas",
+        "san martín de tucumán",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50sanmartin",
+        "camiseta",
+        "clubes",
+        "indumentaria",
+        "men",
+        "remerasycamisetas",
+        "san martín de tucumán",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632658198",
+      "label": "Campera Kappa Seddolo",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632985878",
+      "label": "Remera Termica Manga Larga",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148633018646",
+      "label": "Camiseta Kombat Home Lady Huracán",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "precyber",
+        "remera",
+        "remerasytop",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "remera",
+        "remerasytop",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148633051414",
+      "label": "Camiseta Kombat Away Lady Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "precyber",
+        "remera",
+        "remerasytop",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "remera",
+        "remerasytop",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148633084182",
+      "label": "Camiseta Kombat Away Kids Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "camiseta",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "kids",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10173171335446",
+      "label": "Zapatillas Astos Md",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10173171466518",
+      "label": "Zapatillas Authentic Sibari",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "nuevacoleccion",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "nuevacoleccion",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10173171499286",
+      "label": "Zapatillas Authentic Altin 3",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10173171663126",
+      "label": "Zapatillas Logo Monsi Mid Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210885370134",
+      "label": "Ojotas Logo Matese",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ojotas",
+        "ojotasysandalias",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210885599510",
+      "label": "Zapatillas Logo Asivat 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210885665046",
+      "label": "Zapatillas Logo Sanpuerto",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210885894422",
+      "label": "Zapatillas Logo Sanpuerto",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210887074070",
+      "label": "Medias Kombat Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210887139606",
+      "label": "Medias Kombat Pro Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "futbol",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220094193942",
+      "label": "Botines Tivoli Ic",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "ic",
+        "men",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "ic",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220094718230",
+      "label": "Zapatillas Logo Abstract",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220094947606",
+      "label": "Zapatillas K-530 RUN",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220095078678",
+      "label": "Zapatillas Logo Sanpuerto",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220095635734",
+      "label": "Pechera entrenamiento",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "deporteindumentaria",
+        "futbol",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "pechera",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "deporteindumentaria",
+        "futbol",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "pechera",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220095701270",
+      "label": "Zapatillas Logo Kary Md Ev Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10222669889814",
+      "label": "Zapatillas Mantua",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10222670020886",
+      "label": "Zapatillas Mantua",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10222670971158",
+      "label": "Zapatillas Logo Monsi Mid Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10222671102230",
+      "label": "Zapatillas Logo Kary Ev Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262104277270",
+      "label": "Ojotas Authentic Adam 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotas",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ojotas",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262104441110",
+      "label": "Sandalias Authentic 222 Banda Aster 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262104572182",
+      "label": "Sandalias Authentic Caius 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262104768790",
+      "label": "Zapatillas Banda Raesa",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "precyber",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "ultimasunidades",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262104867094",
+      "label": "Zapatillas Authentic Banda Barnel 7",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262106112278",
+      "label": "Sandalias Authentic Cloty 1",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "precyber",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "40outlet",
+        "authentic",
+        "calzado",
+        "men",
+        "sandalias",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262106308886",
+      "label": "Zapatillas Logo Sanpuerto",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262107226390",
+      "label": "Zapatillas Funny Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10262108143894",
+      "label": "Zapatillas Logo Maserta 2",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10267787526422",
+      "label": "Zapatillas Padel Burano",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "deportes",
+        "men",
+        "padel",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "deportes",
+        "men",
+        "padel",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10273367163158",
+      "label": "Zapatillas Kombat Performance 4",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10273367523606",
+      "label": "Zapatillas Logo Sanpuerto Kids",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10286257799446",
+      "label": "Botines Merano Tg",
+      "antes": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "precyber",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "botines",
+        "calzado",
+        "deportes",
+        "futbol",
+        "men",
+        "salialacancha",
+        "tg",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10339845701910",
+      "label": "Calza corta",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "calza",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "calza",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10340819403030",
+      "label": "Polo Kappa Logo Shara",
+      "antes": [
+        "30cyber",
+        "30outlet",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "polo",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "indumentaria",
+        "men",
+        "outlet30y40",
+        "polo",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10340819534102",
+      "label": "Buzo Kappa Logo Korpo Zaive",
+      "antes": [
+        "25cyber",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10340819566870",
+      "label": "Buzo Kappa Logo Korpo Zaive",
+      "antes": [
+        "20precyber",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10340819599638",
+      "label": "Buzo Kappa Logo Korpo Zaive",
+      "antes": [
+        "20precyber",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "precyber",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10396848390422",
+      "label": "Short Kombat Pro Ryder Huracán",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10401476346134",
+      "label": "Pantorrilleras Kappa Kombat Spark Huracan",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "accesorios",
+        "clubes",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "accesorios",
+        "clubes",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10401476378902",
+      "label": "Pantorrilleras Kappa Kombat Spark Huracan",
+      "antes": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "accesorios",
+        "clubes",
+        "huracán",
+        "medias",
+        "men",
+        "precyber",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "50clubes",
+        "50huracan",
+        "accesorios",
+        "clubes",
+        "huracán",
+        "medias",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10438126108950",
+      "label": "Remera Térmica Kappa Kombat Skin Huracan",
+      "antes": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "precyber",
+        "remera",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "50clubes",
+        "50huracan",
+        "clubes",
+        "huracán",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10476388385046",
+      "label": "Short Kappa Helium Mixio Pro Club Atlético Tucumán",
+      "antes": [
+        "2026",
+        "atlético tucumán",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "promocamisetashort",
+        "short"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "promocamisetashort",
+        "short"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10476388778262",
+      "label": "Musculosa Kappa Helium Masco Pro Club Atlético Tucumán",
+      "antes": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10476388843798",
+      "label": "Musculosa Kappa Helium Masco Pro Club Atlético Tucumán",
+      "antes": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "remerasycamisetas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10765826031894",
+      "label": "Zapatillas Empoli",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "kids",
+        "outlet",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10765826228502",
+      "label": "Zapatillas Logo Faster Hombre",
+      "antes": [
+        "40cyber",
+        "40outlet",
+        "calzado",
+        "men",
+        "precyber",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "despues": [
+        "40outlet",
+        "calzado",
+        "men",
+        "ultimasunidades",
+        "zapatillas"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
