@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261222-104756-6bcd58",
+      "fecha": "2026-12-22 10:47:56",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «cybermonday, precyber, precybermujer, precyberhombre, lajoaquiprecyber» en 932 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 932,
+      "ok": 932,
+      "deshecha_por": null
+    },
+    {
       "id": "20261222-102532-ba30b5",
       "fecha": "2026-12-22 10:25:32",
       "usuario": "app",
