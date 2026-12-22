@@ -1,0 +1,2974 @@
+{
+  "id": "20261222-105733-4b04e0",
+  "fecha": "2026-12-22 10:57:33",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : quitar «50hotsale, hotsale» en 114 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10103760716054",
+      "label": "Riñonera Logo Dressy",
+      "antes": [
+        "50hotsale",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "mujer",
+        "riñonera",
+        "ultimasunidades",
+        "unisex",
+        "waistbag",
+        "women"
+      ],
+      "despues": [
+        "hombre",
+        "indumentaria",
+        "men",
+        "mujer",
+        "riñonera",
+        "ultimasunidades",
+        "unisex",
+        "waistbag",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103761404182",
+      "label": "Mochila Authentic Vilelmo",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "authentic",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103761535254",
+      "label": "Mochila Authentic Vilelmo",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "men",
+        "mochila",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "authentic",
+        "hombre",
+        "men",
+        "mochila",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103761633558",
+      "label": "Mochila Authentic Vilelmo",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "authentic",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103764353302",
+      "label": "Gorra Kappa Authentic Baru",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "accesorioscap/hat",
+        "authentic",
+        "gorra",
+        "hombre",
+        "hotsale",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "accesorioscap/hat",
+        "authentic",
+        "gorra",
+        "hombre",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103764549910",
+      "label": "Gorra Kappa Authentic Baru",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "accesorioscap/hat",
+        "authentic",
+        "gorra",
+        "hotsale",
+        "men",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "despues": [
+        "accesorios",
+        "accesorioscap/hat",
+        "authentic",
+        "gorra",
+        "men",
+        "ultimasunidades",
+        "unisex"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103783522582",
+      "label": "Medias Generic Soccer",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "accesoriosmedias",
+        "club",
+        "clubes",
+        "hombre",
+        "hotsale",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "accesoriosmedias",
+        "club",
+        "clubes",
+        "hombre",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785062678",
+      "label": "Medias Kombat Spark Pro Aldosivi",
+      "antes": [
+        "50hotsale",
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "hotsale",
+        "medias",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "anterior",
+        "club",
+        "clubes",
+        "deportes",
+        "futbol",
+        "medias",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103785947414",
+      "label": "Remera Logo Ari",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103786275094",
+      "label": "Remera Logo Ari",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103786471702",
+      "label": "Remera Logo Ari",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103786635542",
+      "label": "Pantalón Banda Wastoria Snaps Sliim",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stockmujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stockmujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103786832150",
+      "label": "Remera Logo Cabou",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103787094294",
+      "label": "Remera Authentic Estessi",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "men",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103787290902",
+      "label": "Remera Authentic Estessi",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "men",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103787651350",
+      "label": "Short Authentic 222 Banda Treadwellz",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103787946262",
+      "label": "Remera Authentic Banda Balima 222",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103788044566",
+      "label": "Remera Authentic Banda Balima 222",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103788273942",
+      "label": "Remera Authentic Banda Balima 222",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103788536086",
+      "label": "Remera Authentic Banda Balima 222",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103788765462",
+      "label": "Remera Authentic Banda Balima 222",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103789256982",
+      "label": "Remera Authentic 222 Banda Apan",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790010646",
+      "label": "Remera Daffon",
+      "antes": [
+        "50hotsale",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "hombre",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790141718",
+      "label": "Remera Daffon",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790240022",
+      "label": "Remera Daffon",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790371094",
+      "label": "Pantalón Authentic 222 Banda Eristo",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790502166",
+      "label": "Remera 222 Banda Ecop",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790698774",
+      "label": "Campera Authentic 222 Banda Balzi 2",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790862614",
+      "label": "Pantalón 222 Banda Barnu 2",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103790993686",
+      "label": "Pantalón Authentic 222 Banda Alanz 2",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103791321366",
+      "label": "Remera Authentic Runis",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103791911190",
+      "label": "Remera Kombat Drive",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796171030",
+      "label": "Buzo Authentic Emmen",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hombre",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796334870",
+      "label": "Remera Authentic Ghigax",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796465942",
+      "label": "Remera Authentic Ghigax",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103796793622",
+      "label": "Pantalón Kombat Davo",
+      "antes": [
+        "50hotsale",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "training",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "deportes",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "training",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797055766",
+      "label": "Campera Egar Training",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797121302",
+      "label": "Campera Logo Tape",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797317910",
+      "label": "Campera Logo Tape",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797580054",
+      "label": "Pantalón Logo tape Lodz",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797776662",
+      "label": "Pantalón Logo tape Lodz",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103798071574",
+      "label": "Buzo Logo Dafers",
+      "antes": [
+        "50hotsale",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103798169878",
+      "label": "Buzo Logo Dafers",
+      "antes": [
+        "50hotsale",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103798366486",
+      "label": "Campera Kappa Logo Zant",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103798432022",
+      "label": "Campera Kappa Logo Zant",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103805083926",
+      "label": "Remera Authentic Liys",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103805346070",
+      "label": "Remera Logo Sidone",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103805575446",
+      "label": "Remera Logo Silva",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103805837590",
+      "label": "Remera Logo Silva",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103813013782",
+      "label": "Buzo Authentic Haris",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103813079318",
+      "label": "Short Authentic Gabox",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104617238806",
+      "label": "Short Authentic 222 Banda Treadwell",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104617271574",
+      "label": "Short Authentic 222 Banda Treadwell",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104617566486",
+      "label": "Buzo Authentic Fancy",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104618680598",
+      "label": "Buzo Authentic Vaste",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104618844438",
+      "label": "Pantalón Authentic Vuklo",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104619303190",
+      "label": "Buzo Medio Cierre Entrenamiento Aldosivi",
+      "antes": [
+        "50hotsale",
+        "anterior",
+        "buzo",
+        "buzosycamperas",
+        "club",
+        "clubes",
+        "hotsale",
+        "indumentaria",
+        "jumper",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "anterior",
+        "buzo",
+        "buzosycamperas",
+        "club",
+        "clubes",
+        "indumentaria",
+        "jumper",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620024086",
+      "label": "Calza Kombat Felis",
+      "antes": [
+        "50hotsale",
+        "calza",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "legging",
+        "Out of stock",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "calza",
+        "deportes",
+        "indumentaria",
+        "legging",
+        "Out of stock",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620089622",
+      "label": "Remera Authentic Graphik Gerry",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620155158",
+      "label": "Remera Logo Avera",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620187926",
+      "label": "Remera Logo Avera",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620220694",
+      "label": "Musculosa Logo Vauste",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "musculosa",
+        "Out of stock",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "musculosa",
+        "Out of stock",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620482838",
+      "label": "Remera Logo Egras",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104620941590",
+      "label": "Remera Logo Cabas",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104621138198",
+      "label": "Remera Logo Cabas",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104631099670",
+      "label": "Remera Logo Tape W",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104631427350",
+      "label": "Remera Logo Tape W",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104631591190",
+      "label": "Remera Logo Tape Seffi",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104632803606",
+      "label": "Calza Corta Kombat Studa",
+      "antes": [
+        "50hotsale",
+        "calza",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "leggingmujer",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "calza",
+        "deportes",
+        "indumentaria",
+        "leggingmujer",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104632967446",
+      "label": "Buzo Authentic Graphik Grear",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104633196822",
+      "label": "Buzo Authentic Graphik Grear",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104633950486",
+      "label": "Pantalón Authentic Graphik Georgia",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "mujer",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104635818262",
+      "label": "Remera Kombat Etru",
+      "antes": [
+        "50hotsale",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "deportes",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104636375318",
+      "label": "Remera Kombat Etru",
+      "antes": [
+        "50hotsale",
+        "deportes",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "deportes",
+        "indumentaria",
+        "Out of stock",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104646140182",
+      "label": "Remera Authentic Tahitix",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104654168342",
+      "label": "Short Logo Gabry",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "Out of stock",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104656003350",
+      "label": "Pantalón Logo Kappa",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "jogger",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "jogger",
+        "Out of stock",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104690376982",
+      "label": "Top Dalo",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "lajoaqui",
+        "Out of stock",
+        "remerasytop",
+        "top",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "lajoaqui",
+        "Out of stock",
+        "remerasytop",
+        "top",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104690966806",
+      "label": "Remera Termica Manga Larga",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104692048150",
+      "label": "Remera Dassi Training",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "t-shirt",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104692310294",
+      "label": "Remera Ereo Training",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104692474134",
+      "label": "Remera Ereo Training",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "new in",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "new in",
+        "Out of stock",
+        "remera",
+        "remerasycamisetas",
+        "t-shirt",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104692801814",
+      "label": "Campera Kappa Logo Wood",
+      "antes": [
+        "50hotsale",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104693260566",
+      "label": "Campera Kappa Logo Wood",
+      "antes": [
+        "50hotsale",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104693457174",
+      "label": "Buzo Logo Elisa",
+      "antes": [
+        "50hotsale",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104693621014",
+      "label": "Buzo Logo Elisa",
+      "antes": [
+        "50hotsale",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "Out of stock",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104697913622",
+      "label": "Campera Kappa Arsaco 2024",
+      "antes": [
+        "50hotsale",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147768992022",
+      "label": "Medias Kappa Authentic Grapich",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147769057558",
+      "label": "Medias Kappa Authentic Grapich",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147769221398",
+      "label": "Medias Authentic Lodo",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10147769286934",
+      "label": "Medias Quarter High Authentic Lyis",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "hombre",
+        "indumentaria",
+        "medias",
+        "men",
+        "mujer",
+        "Out of stock",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148627579158",
+      "label": "Remera Kappa 4 Bofi",
+      "antes": [
+        "4team",
+        "50hotsale",
+        "deporteindumentaria",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "salialacancha",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "4team",
+        "deporteindumentaria",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "salialacancha",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148631183638",
+      "label": "Remera Kappa Logo Syaro",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148631281942",
+      "label": "Remera Kappa Logo Syaro",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148631478550",
+      "label": "Remera Logo Egras",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148631675158",
+      "label": "Remera Logo Evai",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632297750",
+      "label": "Remera Kombat Ecir",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632559894",
+      "label": "Remera Kombat Dassi",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632822038",
+      "label": "Calza Logo Capriz",
+      "antes": [
+        "50hotsale",
+        "calza",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "calza",
+        "indumentaria",
+        "mujer",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632953110",
+      "label": "Remera Termica Manga Larga",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10152673739030",
+      "label": "Pantalón 222 Banda Venom",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10173171826966",
+      "label": "Medias Quarter High Authentic Lyis",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "medias",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "medias",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886222102",
+      "label": "Campera 4 Soccer Verone",
+      "antes": [
+        "50hotsale",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "salialacancha",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "men",
+        "salialacancha",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886287638",
+      "label": "Campera 4 Soccer Verone",
+      "antes": [
+        "50hotsale",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "salialacancha",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "men",
+        "salialacancha",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886517014",
+      "label": "Buzo Logo Ezia Crew",
+      "antes": [
+        "50hotsale",
+        "buzo",
+        "buzosycamperas",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "buzo",
+        "buzosycamperas",
+        "indumentaria",
+        "men",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886549782",
+      "label": "Calza Corta Kombat Dele",
+      "antes": [
+        "50hotsale",
+        "calza",
+        "hotsale",
+        "indumentaria",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "calza",
+        "indumentaria",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886713622",
+      "label": "Short Dana Training",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "pantalonesyshorts",
+        "short",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886746390",
+      "label": "Calza Logo Barni",
+      "antes": [
+        "50hotsale",
+        "calza",
+        "hotsale",
+        "indumentaria",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "calza",
+        "indumentaria",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886844694",
+      "label": "Pantalón Authentic Tarioyx",
+      "antes": [
+        "50hotsale",
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10210886942998",
+      "label": "Sombrero Kappa Authentic Gava",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "accesoriosmen",
+        "authentic",
+        "hotsale",
+        "sombrero",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "accesoriosmen",
+        "authentic",
+        "sombrero",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10220095176982",
+      "label": "Pechera entrenamiento",
+      "antes": [
+        "50hotsale",
+        "deporteindumentaria",
+        "futbol",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "pechera",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "deporteindumentaria",
+        "futbol",
+        "indumentaria",
+        "men",
+        "pechera",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10231618208022",
+      "label": "Musculosa Kappa Logo Eta",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "musculosa",
+        "remerasycamisetas",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "indumentaria",
+        "musculosa",
+        "remerasycamisetas",
+        "remerasytop",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10312378515734",
+      "label": "Remera térmica",
+      "antes": [
+        "50hotsale",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "indumentaria",
+        "men",
+        "remera",
+        "remerasycamisetas",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10378762092822",
+      "label": "Mochila Authentic Vilelmo",
+      "antes": [
+        "50hotsale",
+        "accesorios",
+        "authentic",
+        "hotsale",
+        "men",
+        "mochila",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "accesorios",
+        "authentic",
+        "men",
+        "mochila",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
