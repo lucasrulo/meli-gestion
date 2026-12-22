@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261222-102532-ba30b5",
+      "fecha": "2026-12-22 10:25:32",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «20precyber, 25cyber, 25cybermonday, 30calzado, 30cyber, 30cybermonday, 35authentic, 40calzado, 40cyber, 40cybermonday, 50cyber, 50cybermonday, 50hotsale, 50off, 60cyber, 60off» en 811 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 811,
+      "ok": 811,
+      "deshecha_por": null
+    },
+    {
       "id": "20261222-102135-2962d9",
       "fecha": "2026-12-22 10:21:35",
       "usuario": "app",
