@@ -1,0 +1,379 @@
+{
+  "id": "20261222-132641-0372af",
+  "fecha": "2026-12-22 13:26:41",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : quitar «hotsale, lajoaquioutlet» en 13 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10103757439254",
+      "label": "Gorra Aldosivi 2023",
+      "antes": [
+        "2025",
+        "2x1aldosivi",
+        "accesorios",
+        "aldosivi",
+        "anterior",
+        "clubes",
+        "futbol",
+        "gorra",
+        "hat",
+        "hotsale",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "2025",
+        "2x1aldosivi",
+        "accesorios",
+        "aldosivi",
+        "anterior",
+        "clubes",
+        "futbol",
+        "gorra",
+        "hat",
+        "men",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103760847126",
+      "label": "Riñonera Logo Dressy",
+      "antes": [
+        "30outlet",
+        "hombre",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "mujer",
+        "outlet30y40",
+        "riñonera",
+        "ultimasunidades",
+        "unisex",
+        "waistbag",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "hombre",
+        "indumentaria",
+        "men",
+        "mujer",
+        "outlet30y40",
+        "riñonera",
+        "ultimasunidades",
+        "unisex",
+        "waistbag",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103761928470",
+      "label": "Botinero Club Atlético Tucumán",
+      "antes": [
+        "2025",
+        "accesorios",
+        "atlético tucumán",
+        "bag",
+        "botinero",
+        "clubes",
+        "futbol",
+        "hotsale",
+        "men",
+        "mochila",
+        "salialacancha",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "despues": [
+        "2025",
+        "accesorios",
+        "atlético tucumán",
+        "bag",
+        "botinero",
+        "clubes",
+        "futbol",
+        "men",
+        "mochila",
+        "salialacancha",
+        "temporadasanteriores",
+        "ultimasunidades",
+        "unisex",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103797973270",
+      "label": "Pantalón Logo tape Lodz",
+      "antes": [
+        "30outlet",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "30outlet",
+        "indumentaria",
+        "mujer",
+        "outlet30y40",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10103813374230",
+      "label": "Calza Drumalio",
+      "antes": [
+        "calza",
+        "hotsale",
+        "indumentaria",
+        "men"
+      ],
+      "despues": [
+        "calza",
+        "indumentaria",
+        "men"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104617369878",
+      "label": "Short Authentic 222 Banda Treadwell",
+      "antes": [
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "short"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104619499798",
+      "label": "Campera Salida Cuello Alto Aldosivi",
+      "antes": [
+        "2025",
+        "2x1aldosivi",
+        "aldosivi",
+        "anterior",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "2025",
+        "2x1aldosivi",
+        "aldosivi",
+        "anterior",
+        "buzosycampera",
+        "campera",
+        "clubes",
+        "indumentaria",
+        "men",
+        "Out of stock",
+        "temporadasanteriores",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10104697618710",
+      "label": "Campera Kappa Arsaco 2024",
+      "antes": [
+        "30outlet",
+        "buzosycampera",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "men blackfriday",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "30outlet",
+        "buzosycampera",
+        "campera",
+        "indumentaria",
+        "men blackfriday",
+        "outlet30y40",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148627677462",
+      "label": "Remera Kappa 4 Bofi",
+      "antes": [
+        "4team",
+        "deporteindumentaria",
+        "hotsale",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "salialacancha",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "despues": [
+        "4team",
+        "deporteindumentaria",
+        "indumentaria",
+        "mujer",
+        "remera",
+        "remerasytop",
+        "salialacancha",
+        "training",
+        "ultimasunidades",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632199446",
+      "label": "Pantalón Kappa Authentic Graphik",
+      "antes": [
+        "authentic",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "authentic",
+        "indumentaria",
+        "men",
+        "pantalonesyshorts",
+        "pantalón",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10148632854806",
+      "label": "Campera Arminzip Club Atlético Tucumán",
+      "antes": [
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "coleccionanterior",
+        "hotsale",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "despues": [
+        "buzosycamperas",
+        "campera",
+        "club",
+        "clubes",
+        "coleccionanterior",
+        "indumentaria",
+        "men",
+        "ultimasunidades"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10194118344982",
+      "label": "Campera 222 Banda Nolan Zip",
+      "antes": [
+        "authentic",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "lajoaqui",
+        "lajoaquioutlet",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "lajoaqui",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10194118672662",
+      "label": "Campera 222 Banda Nolan Zip",
+      "antes": [
+        "authentic",
+        "buzosycamperas",
+        "campera",
+        "hotsale",
+        "indumentaria",
+        "lajoaqui",
+        "lajoaquioutlet",
+        "women"
+      ],
+      "despues": [
+        "authentic",
+        "buzosycamperas",
+        "campera",
+        "indumentaria",
+        "lajoaqui",
+        "women"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}
