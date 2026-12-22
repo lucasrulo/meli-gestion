@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261222-101808-17faa8",
+      "fecha": "2026-12-22 10:18:08",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «10cyber» en 3 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 3,
+      "ok": 3,
+      "deshecha_por": null
+    },
+    {
       "id": "20261221-114810-5cfad0",
       "fecha": "2026-12-21 11:48:10",
       "usuario": "app",
