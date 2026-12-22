@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261222-130030-bdbf13",
+      "fecha": "2026-12-22 13:00:30",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «20precyber, 25cyber, 30cyber, 40cyber, 60cyber, calzadoprecybermujer, ddm, hotsale, precyber, precyberhombre, precybermujer» en 189 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 189,
+      "ok": 189,
+      "deshecha_por": null
+    },
+    {
       "id": "20261222-105733-4b04e0",
       "fecha": "2026-12-22 10:57:33",
       "usuario": "app",
