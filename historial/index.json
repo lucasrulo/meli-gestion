@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261222-132641-0372af",
+      "fecha": "2026-12-22 13:26:41",
+      "usuario": "app",
+      "canal": "Shopify",
+      "tienda": "kappa",
+      "accion": "tags_set",
+      "descripcion": "Kappa Argentina : quitar «hotsale, lajoaquioutlet» en 13 productos",
+      "reversible": true,
+      "deshace": null,
+      "total": 13,
+      "ok": 13,
+      "deshecha_por": null
+    },
+    {
       "id": "20261222-130030-bdbf13",
       "fecha": "2026-12-22 13:00:30",
       "usuario": "app",
