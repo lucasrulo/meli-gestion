@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261223-182739-a2172d",
+      "fecha": "2026-12-23 18:27:39",
+      "usuario": "app",
+      "canal": "MeLi",
+      "tienda": "KAPPA",
+      "accion": "meli_descripcion",
+      "descripcion": "Descripción MeLi: Zapatillas Kappa Authentic Darwin Grises",
+      "reversible": true,
+      "deshace": null,
+      "total": 1,
+      "ok": 1,
+      "deshecha_por": null
+    },
+    {
       "id": "20261223-182650-b097d3",
       "fecha": "2026-12-23 18:26:50",
       "usuario": "app",
