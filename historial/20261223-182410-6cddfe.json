@@ -1,0 +1,24 @@
+{
+  "id": "20261223-182410-6cddfe",
+  "fecha": "2026-12-23 18:24:10",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "KAPPA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Zapatillas Kappa Logo Shay Ev Kids Blancas Y Rosas",
+  "filas": [
+    {
+      "id": "MLA3706491926",
+      "label": "Zapatillas Kappa Logo Shay Ev Kids Blancas Y Rosas",
+      "antes": "",
+      "despues": "Las zapatillas Kappa Logo Shay EV Kids están diseñadas para brindar comodidad y libertad de movimiento a los más chicos. Su diseño deportivo combina practicidad y resistencia, con una suela flexible que acompaña el movimiento natural del pie en cada paso.\n\nIdeales para el uso diario, ofrecen comodidad y versatilidad para acompañar a los niños en sus juegos, actividades y aventuras.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "663525160"
+  },
+  "reversible": true,
+  "deshace": null
+}
