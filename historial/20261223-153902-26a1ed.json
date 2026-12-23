@@ -1,0 +1,24 @@
+{
+  "id": "20261223-153902-26a1ed",
+  "fecha": "2026-12-23 15:39:02",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "COLUMBIA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Short Columbia Pfg Rambler Verde Hombre",
+  "filas": [
+    {
+      "id": "MLA3994933346",
+      "label": "Short Columbia Pfg Rambler Verde Hombre",
+      "antes": "",
+      "despues": "Equipados con tecnología que bloquea los rayos UV y se seca rápidamente, estos pantalones cortos forrados te mantienen cómodo dentro y fuera del agua. Así que, ¡anímate a darte un chapuzón mientras pescas!",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "3227271898"
+  },
+  "reversible": true,
+  "deshace": null
+}
