@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261223-172821-040f8f",
+      "fecha": "2026-12-23 17:28:21",
+      "usuario": "app",
+      "canal": "MeLi",
+      "tienda": "KAPPA",
+      "accion": "meli_descripcion",
+      "descripcion": "Descripción MeLi: Zapatillas Kappa Logo Maribel Ev Kids Negras Negro 32 Ar",
+      "reversible": true,
+      "deshace": null,
+      "total": 6,
+      "ok": 6,
+      "deshecha_por": null
+    },
+    {
       "id": "20261223-172545-f18b49",
       "fecha": "2026-12-23 17:25:45",
       "usuario": "app",
