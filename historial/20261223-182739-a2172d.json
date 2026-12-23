@@ -1,0 +1,24 @@
+{
+  "id": "20261223-182739-a2172d",
+  "fecha": "2026-12-23 18:27:39",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "KAPPA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Zapatillas Kappa Authentic Darwin Grises",
+  "filas": [
+    {
+      "id": "MLA1937561829",
+      "label": "Zapatillas Kappa Authentic Darwin Grises",
+      "antes": "",
+      "despues": "Diseñadas con una estética moderna y minimalista, son ideales para quienes buscan un calzado versátil que combine con cualquier outfit. Su construcción en materiales sintéticos y textiles brinda durabilidad y ligereza, mientras que la suela de goma asegura buen agarre y estabilidad en distintas superficies.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "663525160"
+  },
+  "reversible": true,
+  "deshace": null
+}

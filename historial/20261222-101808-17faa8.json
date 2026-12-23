@@ -1,0 +1,111 @@
+{
+  "id": "20261222-101808-17faa8",
+  "fecha": "2026-12-22 10:18:08",
+  "usuario": "app",
+  "canal": "Shopify",
+  "tienda": "kappa",
+  "accion": "tags_set",
+  "descripcion": "Kappa Argentina : quitar «10cyber» en 3 productos",
+  "filas": [
+    {
+      "id": "gid://shopify/Product/10476388385046",
+      "label": "Short Kappa Helium Mixio Pro Club Atlético Tucumán",
+      "antes": [
+        "10cyber",
+        "2026",
+        "atlético tucumán",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "promocamisetashort",
+        "short"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "pantalonesyshorts",
+        "precyber",
+        "promocamisetashort",
+        "short"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10476388778262",
+      "label": "Musculosa Kappa Helium Masco Pro Club Atlético Tucumán",
+      "antes": [
+        "10cyber",
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber"
+      ],
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "gid://shopify/Product/10476388843798",
+      "label": "Musculosa Kappa Helium Masco Pro Club Atlético Tucumán",
+      "antes": [
+        "10cyber",
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas"
+      ],
+      "despues": [
+        "2026",
+        "atlético tucumán",
+        "club",
+        "clubes",
+        "clubesdescuentos",
+        "indumentaria",
+        "lineaentrenamiento",
+        "men",
+        "musculosa",
+        "precyber",
+        "remerasycamisetas"
+      ],
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {},
+  "reversible": true,
+  "deshace": null
+}

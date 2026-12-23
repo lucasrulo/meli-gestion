@@ -1,0 +1,24 @@
+{
+  "id": "20261223-182207-35ce04",
+  "fecha": "2026-12-23 18:22:07",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "KAPPA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Zapatilla Kappa Logo Calabria Rosas",
+  "filas": [
+    {
+      "id": "MLA3706302614",
+      "label": "Zapatilla Kappa Logo Calabria Rosas",
+      "antes": "",
+      "despues": "Las zapatillas Kappa Logo Calabria combinan un diseño deportivo y moderno con materiales que brindan comodidad y resistencia para el uso diario. Su capellada de mesh y TPU ofrece una estructura liviana y respirable, mientras que la suela de TPR proporciona buena tracción y estabilidad en cada paso.\n\nIdeales para acompañarte en tus actividades cotidianas, con el estilo deportivo característico de Kappa.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "663525160"
+  },
+  "reversible": true,
+  "deshace": null
+}

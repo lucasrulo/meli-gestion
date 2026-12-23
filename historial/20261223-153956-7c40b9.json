@@ -1,0 +1,24 @@
+{
+  "id": "20261223-153956-7c40b9",
+  "fecha": "2026-12-23 15:39:56",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "COLUMBIA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Buzo Polar Columbia Helvetia Ii Azul Hombre",
+  "filas": [
+    {
+      "id": "MLA2123728005",
+      "label": "Buzo Polar Columbia Helvetia Ii Azul Hombre",
+      "antes": "",
+      "despues": "Un polar icónico, creado en 1991. Confeccionado en tela afelpada y supersuave para protegerte del frío, este jersey con cierre de broches al frente presenta prácticos detalles para tus aventuras en la ciudad, en el campamento o en la montaña. Elige tu combinación de colores favorita o pruébalas todas.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "3227271898"
+  },
+  "reversible": true,
+  "deshace": null
+}

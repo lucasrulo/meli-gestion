@@ -1,0 +1,56 @@
+{
+  "id": "20261223-172545-f18b49",
+  "fecha": "2026-12-23 17:25:45",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "KAPPA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+  "filas": [
+    {
+      "id": "MLA2169438539",
+      "label": "Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+      "antes": "",
+      "despues": "Remera confeccionada en jersey, de diseño cómodo y estilo urbano. Presenta estampa de marca central que aporta identidad y protagonismo, y pliegues en ambos laterales que suman detalle y movimiento, creando una silueta moderna y versátil.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "MLA2169438549",
+      "label": "Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+      "antes": "",
+      "despues": "Remera confeccionada en jersey, de diseño cómodo y estilo urbano. Presenta estampa de marca central que aporta identidad y protagonismo, y pliegues en ambos laterales que suman detalle y movimiento, creando una silueta moderna y versátil.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "MLA4050504458",
+      "label": "Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+      "antes": "",
+      "despues": "Remera confeccionada en jersey, de diseño cómodo y estilo urbano. Presenta estampa de marca central que aporta identidad y protagonismo, y pliegues en ambos laterales que suman detalle y movimiento, creando una silueta moderna y versátil.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "MLA4050504460",
+      "label": "Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+      "antes": "",
+      "despues": "Remera confeccionada en jersey, de diseño cómodo y estilo urbano. Presenta estampa de marca central que aporta identidad y protagonismo, y pliegues en ambos laterales que suman detalle y movimiento, creando una silueta moderna y versátil.",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "id": "MLA2169413843",
+      "label": "Remera Kappa Authentic Vetra Tee Bordo Bordó Xl",
+      "antes": "",
+      "despues": "Remera confeccionada en jersey, de diseño cómodo y estilo urbano. Presenta estampa de marca central que aporta identidad y protagonismo, y pliegues en ambos laterales que suman detalle y movimiento, creando una silueta moderna y versátil.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "663525160"
+  },
+  "reversible": true,
+  "deshace": null
+}

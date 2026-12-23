@@ -1,0 +1,24 @@
+{
+  "id": "20261223-153646-4b1192",
+  "fecha": "2026-12-23 15:36:46",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "COLUMBIA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Remera Columbia Estampado Rolling Bend Negra Mujer",
+  "filas": [
+    {
+      "id": "MLA2264725483",
+      "label": "Remera Columbia Estampado Rolling Bend Negra Mujer",
+      "antes": "",
+      "despues": "Esta remera de Columbia para mujer es un clásico para todos los días con estampado. Es suave y cómoda y está hecha de algodón 100 % orgánico.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "3227271898"
+  },
+  "reversible": true,
+  "deshace": null
+}
