@@ -1,0 +1,24 @@
+{
+  "id": "20261223-182650-b097d3",
+  "fecha": "2026-12-23 18:26:50",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "KAPPA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Zapatillas Kappa Authentic Ceresol 2 Negro Y Gris",
+  "filas": [
+    {
+      "id": "MLA1911176567",
+      "label": "Zapatillas Kappa Authentic Ceresol 2 Negro Y Gris",
+      "antes": "",
+      "despues": "Las Kappa Authentic Ceresol 2 combinan un diseño clásico con un estilo deportivo ideal para el uso diario. Su capellada resistente ofrece un ajuste cómodo, mientras que la entresuela brinda una pisada confortable y la suela de goma proporciona buena tracción y estabilidad.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "663525160"
+  },
+  "reversible": true,
+  "deshace": null
+}
