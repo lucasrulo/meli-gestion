@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261223-153902-26a1ed",
+      "fecha": "2026-12-23 15:39:02",
+      "usuario": "app",
+      "canal": "MeLi",
+      "tienda": "COLUMBIA",
+      "accion": "meli_descripcion",
+      "descripcion": "Descripción MeLi: Short Columbia Pfg Rambler Verde Hombre",
+      "reversible": true,
+      "deshace": null,
+      "total": 1,
+      "ok": 1,
+      "deshecha_por": null
+    },
+    {
       "id": "20261223-153646-4b1192",
       "fecha": "2026-12-23 15:36:46",
       "usuario": "app",
