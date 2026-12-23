@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261223-182207-35ce04",
+      "fecha": "2026-12-23 18:22:07",
+      "usuario": "app",
+      "canal": "MeLi",
+      "tienda": "KAPPA",
+      "accion": "meli_descripcion",
+      "descripcion": "Descripción MeLi: Zapatilla Kappa Logo Calabria Rosas",
+      "reversible": true,
+      "deshace": null,
+      "total": 1,
+      "ok": 1,
+      "deshecha_por": null
+    },
+    {
       "id": "20261223-181952-c318bd",
       "fecha": "2026-12-23 18:19:52",
       "usuario": "app",
