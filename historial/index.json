@@ -1,6 +1,20 @@
 {
   "ops": [
     {
+      "id": "20261223-181952-c318bd",
+      "fecha": "2026-12-23 18:19:52",
+      "usuario": "app",
+      "canal": "MeLi",
+      "tienda": "KAPPA",
+      "accion": "meli_descripcion",
+      "descripcion": "Descripción MeLi: Zapatillas Kappa Kombat Padel Match Amarrilo Y Fluor Amarillo-fluor 40 Ar",
+      "reversible": true,
+      "deshace": null,
+      "total": 11,
+      "ok": 11,
+      "deshecha_por": null
+    },
+    {
       "id": "20261223-172821-040f8f",
       "fecha": "2026-12-23 17:28:21",
       "usuario": "app",
