@@ -1,0 +1,24 @@
+{
+  "id": "20261223-154152-564cf8",
+  "fecha": "2026-12-23 15:41:52",
+  "usuario": "app",
+  "canal": "MeLi",
+  "tienda": "COLUMBIA",
+  "accion": "meli_descripcion",
+  "descripcion": "Descripción MeLi: Remera Estampado Csc Columbia Beige Hombre",
+  "filas": [
+    {
+      "id": "MLA4165810834",
+      "label": "Remera Estampado Csc Columbia Beige Hombre",
+      "antes": "",
+      "despues": "Esta remera de Columbia para hombre es suave y cómoda para el día a día. Está confeccionada con 100 % algodón orgánico. El logo clásico en el pecho y el estampado de inspiración natural en la espalda realzan esta remera y le dan un estilo atrevido.",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "meta": {
+    "user_id": "3227271898"
+  },
+  "reversible": true,
+  "deshace": null
+}
